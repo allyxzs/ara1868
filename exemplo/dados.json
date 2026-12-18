@@ -1,0 +1,30 @@
+{
+  "threshold": 200,
+  "kind": "all",
+  "items": [
+    {
+      "name": "Shinjuku",
+      "place": "Tokyo, Japan",
+      "kind": "asia",
+      "value": 365.0,
+      "aux": 16,
+      "year": 1885
+    },
+    {
+      "name": "Shibuya",
+      "place": "Tokyo, Japan",
+      "kind": "asia",
+      "value": 292.0,
+      "aux": 10,
+      "year": 1885
+    },
+    {
+      "name": "Ikebukuro",
+      "place": "Tokyo, Japan",
+      "kind": "asia",
+      "value": 283.0,
+      "aux": 10,
+      "year": 1903
+    }
+  ]
+}
